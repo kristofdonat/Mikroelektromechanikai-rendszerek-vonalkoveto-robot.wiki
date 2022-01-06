@@ -1,4 +1,4 @@
-# Felhasznált eszközök:
+# Felhasznált eszközök
 * Raspberry Pi Model B a vezérléshez
 * 9V-os elem és gyári elemcsatlakozó a motorok működtetéséhez
 * 2 db TCRT5000 IR reflex követő érzékelő modul a vonalkövetéshez
@@ -18,7 +18,7 @@
 # Összeszerelés
 1. DC motorok csatlakoztatása a motorvezérlőhöz 
 
-2-2 db 20 cm-es anya-apa jumper kábelt összekötjük a motorvezérlővel úgy, hogy az anya végeit lecsípjük és ráfűzzük a motorokra, míg az apa végeit csatlakoztatjuk a motorvezérlő OUT1 - OUT2 (bal motor), OUT3 - OUT4 (jobb motor), pinjeihez (először csavarhúzóval meglazítjuk a pineket, majd beillesztjük az apa végeket, végül visszazárjuk a pineket).
+2-2 db 20 cm-es anya-apa jumper kábellel összekötjük a motorvezérlővel úgy, hogy az anya végeit lecsípjük és ráfűzzük a motorok érintkezőjére, míg az apa végeit csatlakoztatjuk a motorvezérlő OUT1 - OUT2 (bal motor), OUT3 - OUT4 (jobb motor), pinjeihez (először csavarhúzóval meglazítjuk a pineket, majd beillesztjük az apa végeket, végül visszazárjuk a pineket).
 
 2. Az elem csatlakoztatása a motorvezérlőhöz
 
@@ -28,5 +28,10 @@ Az elemcsatlakozót összeillesztjük az elemmel, majd a negatív végét a moto
 
 4 db 20 cm-es anya-anya kábellel összekötjük a motorvezérlőt a Raspberryvel a következőképpen: IN1 - IN2 (bal motor) motorvezérlő pinek, a Raspberry GPIO5 - GPIO6 pinjeihez, ugyanígy a IN3 - IN4 pinek a GPIO23 - GPIO24 pinekhez.
 
-4. Érzékelők csatlakoztatása a próbapanelhez majd a Raspberryhez
+4. Szenzorok csatlakoztatása a próbapanelhez majd a Raspberryhez
 
+5. 
+
+6. 
+
+7. 
