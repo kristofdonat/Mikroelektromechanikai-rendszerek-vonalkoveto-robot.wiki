@@ -13,17 +13,11 @@ A robot kódja python nyelven íródott. Összesen két szálon fut, egy szál f
 A robot irányítása egy nagyon egyszerű kódon alapszik:
 
 `        ## Stage 1
-
         if left_detect == 0 and right_detect == 0:
-
             left_mot = 1
-
             right_mot = 1
-
         ## Stage 2
-
         if left_detect == 0 and right_detect == 1:
-
             left_mot = -1
         if left_detect == 1 and right_detect == 0:
             right_mot = -1`
