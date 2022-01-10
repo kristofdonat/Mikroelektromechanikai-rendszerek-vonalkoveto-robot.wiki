@@ -35,7 +35,7 @@ A két szenzort belehelyezzük a próbapanel valamelyik betűvel jelzett oszlop�
 
 5. Nyomógomb és ellenállás berakása
 
-A nyomógombot beledugjuk a próbapanelba, majd 2 darab anya-apa kábellel, amelyeknek az apa végeit a pinekkel megegyező sorba kötjük, csatlakoztatjuk a Raspberryhez. Az egyik anya véget a Raspberry 3V3 Power pinjébe, a másikat pedig a GPIO10 pinbe.
+A gomb megnyomásával lesz majd elindítható a vonalkövetési program. A nyomógombot beledugjuk a próbapanelba, majd 2 darab anya-apa kábellel, amelyeknek az apa végeit a pinekkel megegyező sorba kötjük, csatlakoztatjuk a Raspberryhez. Az egyik anya véget a Raspberry 3V3 Power pinjébe, a másikat pedig a GPIO10 pinbe.
 10 kOhm-os ellenállás egyik végét elhelyezzük a nyomógomb pinjéhez, másik végét pedig a negatív oszlopba.
 A nyomógombot végül kivezetjük két darab 20 cm-es anya-apa kábellel a könnyebb kezelhetőség érdekében. 
 
