@@ -1,5 +1,5 @@
 # Bevezetés
-Az elkészült vonalkövető robothoz egy forrásfájlra van szükség, amellyel az egész robot programja lefut, és a roboton megtalálható gombbal indítható a program.
+Az elkészült vonalkövető robothoz egy forrásfájlra van szükség, amellyel az egész robot programja lefut. A robot kódja python nyelven íródott. Összesen két szálon fut, egy szál felel a robot irányításáért, egy másik szál pedig a robot útjának vizualizációjáért. Erre azért van szükség, hogy tudjuk, merre tart a robot.
 
 # Setup
 Ahhoz, hogy a kódot kényelmesen lehessen használni, be kell állítani, hogy a raspberry pi boot folyamata után azonnal elinduljon. Ehhez a 'ROBOT.py' fájlt fel kell másolni a raspberry-re egy tetszőleges mappába, majd a következő sort kell a '.bashrc' fájl végéhez fűzni:
@@ -8,26 +8,38 @@ Ezek után a kód bootoláskor elindul majd az autón. Fontos megjegyezni, hogy 
 * SSID: Oneplus 8 Pro
 * password: 12345678
 
-# A Robot kódja
-A robot kódja python nyelven íródott. Összesen két szálon fut, egy szál felel a robot irányításáért, egy másik szál pedig a robot útjának vizualizációjáért. Erre azért van szükség, hogy tudjuk, merre tart a robot.
-A robot irányítása egy nagyon egyszerű kódon alapszik:
+# A vonalkövetés kódja
+```
+#robot konfiguráció
+robot = Robot(left=(5, 6), right=(24, 23))
+left_sensor = LineSensor(27)
+right_sensor = LineSensor(17)
 
-***
-
-
+def motor_speed():
+    while True:
+        left_detect  = int(left_sensor.value)
+        right_detect = int(right_sensor.value)
+        
         if left_detect == 0 and right_detect == 0:
-            left_mot = 1
-            right_mot = 1
-        if left_detect == 0 and right_detect == 1:
-            left_mot = -1
-        if left_detect == 1 and right_detect == 0:
-            right_mot = -1
+            left_mot = -0.7
+            right_mot = -0.7
 
+        if left_detect == 1 and right_detect == 1:
+            left_mot = -0.7
+            right_mot = -0.7
+       
+        if left_detect == 0 and right_detect == 1:
+            left_mot = 0
+            right_mot = -0.7
+
+        if left_detect == 1 and right_detect == 0:
+            right_mot = 0
+            left_mot = -0.7
+
+```
+* Ha mindkét szenzor fehéret vagy fehéret érzékel, akkor előre megy mindkét motorral.
+* Ha a jobb motor feketét érzékel, akkor a bal motorral megy előre, a jobb megáll.
+* Ha a bal motor feketét érzékel, akkor a jobb motorral megy előre, a bal megáll.
+* _A '-1'-es érték ne legyen megzavaró, ez a GPIO bemeneti értéke, a motor orientációjából adódóan megy előre_
 
 ***
-
-* Ha mindkét szenzor fehéret érzékel, akkor előre megy mindkét motorral
-* Ha a jobb motor feketét érzékel, akkor a bal motorral megy előre
-* Ha a bal motor feketét érzékel, akkor a jobb motorral megy előre
-_A '-1'-es érték ne legyen megzavaró, ez a GPIO bemeneti értéke, a motor orientációjából adódóan megy előre_
-
