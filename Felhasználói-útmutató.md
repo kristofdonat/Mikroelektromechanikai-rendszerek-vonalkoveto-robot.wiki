@@ -45,3 +45,6 @@ Következő lépésnek belehelyezzük a motorvezérlőt, egy doboz darabkával e
 Utána ismét egy doboz darabkával elválasztva felülre elhelyezzük a Raspberryt.
 Végül a doboz elején kivágunk két darab nyílást a szenzoroknak, és a próbapanelt belerakjuk a doboz elejébe úgy, hogy a szenzorok végei "kilógjanak" a dobozból.
 
+7. Tesztelés
+
+Ezek után már csak áramforráshoz kell csatlakoztatni a Raspberryt (+ szigszalagot leragasztani, amin végigmegy), és elindítani rajta a programot.
