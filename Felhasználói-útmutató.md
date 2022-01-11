@@ -1,11 +1,11 @@
 # Felhasznált eszközök
 * Raspberry Pi Model B a vezérléshez
+* Powerbank (+typec kábel) a Raspberry áramellátásához
 * 9V-os elem és gyári elemcsatlakozó a motorok működtetéséhez
 * 2 db TCRT5000 IR reflex követő érzékelő modul a vonalkövetéshez
 * Breadboard (próbapanel az összeköttetéshez, a forrasztások elkerülése miatt)
 * 2 db DC motor (a két hátsó kerék meghajtásához)
 * H-hidas (léptető)motor L298N vezérlő board (DC motorok vezérléséhez)
-* 1 db nyomógomb (a főprogram indításához)
 * 10 db 20 cm-es anya-anya breadboard jumper kábel
 * 10 db 20 cm-es anya-apa breadboard jumper kábel
 * 10 db 10 cm-es anya-apa breadboard jumper kábel
@@ -14,7 +14,7 @@
 * Hűtőborda a Raspberryhez
 * 2 db hátsó kerék (3D-s nyomtató használatával)
 * 1 db fémkerék (fémből készült golyó egy foglalatban első keréknek)
-
+* Egy kisebb doboz, amibe majd belepakuljok a dolgokat
 ***
 # Összeszerelés
 1. DC motorok csatlakoztatása a motorvezérlőhöz 
@@ -33,13 +33,15 @@ Az elemcsatlakozót összeillesztjük az elemmel, majd a negatív végét a moto
 
 A két szenzort belehelyezzük a próbapanel valamelyik betűvel jelzett oszlopába melyek 3-3 pint foglalnak el. Egy 10 cm-es apa-apa kábel egyik végét a szenzor GND pinjével megyegyező sorba helyezzük, másik végét a próbapanel kék színnel jelzett negatív oszlopába helyezzük. Ugyanígy járunk el a szenzor VCC pinjénél is, csak ott a próbapanel piros színnel jelzett pozítv oszlopába kötjük. Végül egy 20 cm-es anya-apa kábellel a szenzor OUT pinjét a Raspeberry GPIO17 pinjével összekötjük, ami majd a vonal bal oldalát fogja követni. Úgyanezekkel a módszerekkel járunk el a másik szenzor bekötésénél is, csak ott az OUT pint, a GPIO27 pinjébe kötjük, ami a vonal jobb oldalát fogja követni. A két szenzort végül kivezetjük 1-1 20 cm-es anya-apa kábellel a próbapanelből a könnyebb kezelhetőség érdekében.
 
-5. Nyomógomb és ellenállás berakása
-
-A gomb megnyomásával lesz majd elindítható a vonalkövetési program. A nyomógombot beledugjuk a próbapanelba, majd 2 darab anya-apa kábellel, amelyeknek az apa végeit a pinekkel megegyező sorba kötjük, csatlakoztatjuk a Raspberryhez. Az egyik anya véget a Raspberry 3V3 Power pinjébe, a másikat pedig a GPIO10 pinbe.
-10 kOhm-os ellenállás egyik végét elhelyezzük a nyomógomb pinjéhez, másik végét pedig a negatív oszlopba.
-A nyomógombot végül kivezetjük két darab 20 cm-es anya-apa kábellel a könnyebb kezelhetőség érdekében. 
-
-6. Próbapanel csatlakoztatása a Raspberryhez
+5. Próbapanel csatlakoztatása a Raspberryhez
 
 Két darab 20 cm-es anya-apa kábel segítségével biztosítjuk az áramellátást a próbapanelnak. Az egyik kábel anya végét beledugjuk a Raspberry 5V Power pinjébe (jobb oldalon a legfelső pin), az apa végét pedig a próbapanel pirossal jelzett pozitív oszlopának valamelyik pinjébe (célszerű a legelsőbe).
 A másik kábel anya végét bedugjuk a Raspberry GROUND pinjébe, az apa végét végét pedig a próbapanel kékkel jelzett negatív oszlopának valamelyik pinjébe (célszerű a legelsőbe).
+
+6. Belehelyezés dobozba
+
+Egy-egy kisebb lyukat vágunk a dobozra a hátsó kerekeknek, ahol a DC motorokhoz csatlakoznak, melyek AutoCAD-ben lettek megtervezve, majd belerakjuk a doboz hátsó felébe motorokat és összeillesztjük őket.
+Következő lépésnek belehelyezzük a motorvezérlőt, egy doboz darabkával elválasztva a DC motoroktól.
+Utána ismét egy doboz darabkával elválasztva felülre elhelyezzük a Raspberryt.
+Végül a doboz elején kivágunk két darab nyílást a szenzoroknak, és a próbapanelt belerakjuk a doboz elejébe úgy, hogy a szenzorok végei "kilógjanak" a dobozból.
+
