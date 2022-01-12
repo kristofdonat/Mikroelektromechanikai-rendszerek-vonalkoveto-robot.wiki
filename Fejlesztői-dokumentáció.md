@@ -63,9 +63,9 @@ def draw(hova):
         ut[x_helye[0]][x_helye[1]+1] = "X"
         x_helye[1] +=1
 ```
-Ahhoz, hogy pontosan le tudjuk térképezrobot nem teljes egy magnetométer nélkül.
+Ahhoz, hogy pontosan le tudjuk térképezni, ahhoz egy magnetométerre lenne szükség.
 Viszont mivel ezen eszköz nem állt rendelkezésre, ezért ezek nélkül kellett a robot feltérképezését létrehoznunk, így csak a szenzorok értékeiből próbálkozhatunk a térképezéssel, ezt mutatjuk most be.
-A robot teszt adatokkal tökéletesen térképezi le a a bejárt útvonalat, ha lenne magnetometer, ahhoz tudnánk igazítani hogy éppen merre van tájolva, és akkor valós adatokkal is tökéletesen működne.
+A robot teszt adatokkal tökéletesen térképezi le a bejárt útvonalat, ha lenne magnetométer, ahhoz tudnánk igazítani hogy éppen merre van tájolva, és akkor valós adatokkal is tökéletesen működne.
 
 ```
 orientations = [[0, 3, 1], [1, 0, 2], [2, 1, 3], [3, 2, 0]]   # 0 = észak, 1 kelet, 2 dél, 3 nyugat
@@ -117,7 +117,7 @@ def move(hova, orientation):
             draw("bal")
             draw("fel")
 ```
-Így néz ki az általunk megvalósított betájolása, a robot menetirányának haladása közben. 
+Így néz ki az általunk megvalósított betájolás, a robot menetirányának haladása közben. 
 
 ***
 # Twitter kiiratás
